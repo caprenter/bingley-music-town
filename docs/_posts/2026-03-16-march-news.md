@@ -17,7 +17,7 @@ description: The Bradford Accordion Band narrowly missed on the 2026 Royal Phi
 
 ### Grassroots music at Bingley Arts Centre 
 
-Both [Bingley First Monday Folk](https://www.facebook.com/groups/1823602681007824/user/61566637350036) and [Rumble](https://rumbleupbingley.co.uk) have moved to the [Bingley Arts Centre](www.bingleyartscentre.co.uk) following the closing of The Ryshworth Club. 
+Both [Bingley First Monday Folk](https://www.facebook.com/groups/1823602681007824/user/61566637350036) and [Rumble](https://rumbleupbingley.co.uk) have moved to the [Bingley Arts Centre](https://www.bingleyartscentre.co.uk) following the closing of The Ryshworth Club. 
 
 There have been 3 events so far and they all seem to have gone down really well. The next ones are Friday 20th March with [Gilank and Gurgles at Rumble](https://rumbleupbingley.co.uk/events/mar-2026), and then [Serious Sam Barrett on East Monday (6th April) at Bingley First Monday Folk](https://www.facebook.com/events/894019783213793).
 
