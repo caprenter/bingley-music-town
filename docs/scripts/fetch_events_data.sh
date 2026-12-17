@@ -31,6 +31,7 @@ sed -i '1d' "../_data/BACevents.csv"
 sed -i '1d' "../_data/bandstand.csv"
 sed -i '1d' "../_data/bandstand26.csv"
 sed -i '1d' "../_data/chip.csv"
+sed -i '1d' "../_data/WinterConcerts2627.csv"
 #Clean up Chip N ern data
 # Remove listings that are not booked yet
 sed -i '/^Available/d' "../_data/chip.csv"
